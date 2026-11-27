@@ -1,0 +1,62 @@
+{
+  "name": "AK Neon Dark",
+  "dataColors": [
+    "#22D3EE",
+    "#FF8A3D",
+    "#A78BFA",
+    "#34D399",
+    "#F472B6",
+    "#FACC15",
+    "#60A5FA",
+    "#FB7185",
+    "#2DD4BF",
+    "#C084FC"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#E6EDF7",
+  "tableAccent": "#22D3EE",
+  "good": "#34D399",
+  "neutral": "#FACC15",
+  "bad": "#FB7185",
+  "maximum": "#22D3EE",
+  "center": "#A78BFA",
+  "minimum": "#FF8A3D",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#E6EDF7"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#E6EDF7"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#2A3A5C"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#E6EDF7"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
