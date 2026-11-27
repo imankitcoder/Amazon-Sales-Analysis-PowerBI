@@ -2,7 +2,7 @@
 
 An interactive **Power BI dashboard** that analyses Amazon sales data to understand revenue, cost, profit, units sold, and sales performance across regions, item types, and order priorities.
 
-![Dashboard Preview](images/dashboard.png)
+![Dashboard Preview](dashboard.png)
 
 ---
 
